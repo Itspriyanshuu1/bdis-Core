@@ -1,0 +1,16 @@
+product_name,category,selling_price,unit_cost,units_sold,date
+Apple iPhone 15 Pro,Smartphones,1199.00,820.00,45,2025-01-15
+Samsung Galaxy S24 Ultra,Smartphones,1299.00,870.00,38,2025-01-15
+Sony WH-1000XM5 Headphones,Audio,399.99,210.00,75,2025-01-16
+Apple MacBook Air M3,Laptops,1099.00,740.00,52,2025-01-16
+Dell XPS 15 OLED,Laptops,1499.00,1020.00,28,2025-01-17
+Logitech MX Master 3S Mouse,Accessories,99.99,42.00,140,2025-01-17
+Apple Watch Ultra 2,Wearables,799.00,510.00,34,2025-01-18
+Bose QuietComfort Ultra,Audio,429.00,230.00,60,2025-01-18
+Samsung 65-Inch OLED 4K TV,Television,1799.00,1180.00,19,2025-01-19
+Anker 100W Fast Charger,Accessories,59.99,22.00,210,2025-01-19
+Sony PlayStation 5 Slim,Gaming,499.99,380.00,85,2025-01-20
+Nintendo Switch OLED,Gaming,349.99,240.00,95,2025-01-20
+LG C3 55-Inch OLED TV,Television,1399.00,910.00,24,2025-01-21
+Keychron K2 Mechanical Keyboard,Accessories,89.00,38.00,115,2025-01-21
+iPad Air M2 11-Inch,Tablets,599.00,390.00,68,2025-01-22

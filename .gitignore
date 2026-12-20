@@ -1,0 +1,36 @@
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Streamlit & IDE
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local academic reports, presentations, and generator scripts
+report/
+overleaf_bdis_report/
+*.pptx
+*.zip
+data/sample pdf.pdf
+COLLEGE_SUBMISSION_GUIDE.md
+PPT_SLIDES_CONTENT.md
+RESUME_PORTFOLIO_GUIDE.md
+create_implementation_diagram.py
+fill_exact_template.py
+generate_full_report.py
+generate_ppt.py
+merge_reports.py
+prepare_overleaf_assets.py
+sync_latex_to_docx.py
+test_trans.png
